@@ -1,0 +1,5 @@
+/* Article 03 only. MAPS v1.2; shared site CSS remains untouched. */
+.mw-article-body.mw-beyond-logic .mw-beyond-highlight{color:#A64A17;font-weight:700}
+.mw-article-body.mw-beyond-logic .mw-beyond-perspective{color:#56311E;font-weight:750}
+.mw-article-body.mw-beyond-logic .mw-source-link{color:#A64A17;text-decoration:underline;text-underline-offset:3px}
+.mw-article-body.mw-beyond-logic .mw-source-link:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
